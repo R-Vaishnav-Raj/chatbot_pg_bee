@@ -1,1 +1,8 @@
 .env
+
+# Database files
+postgres_data/
+n8n_data/
+
+# Node modules
+node_modules/

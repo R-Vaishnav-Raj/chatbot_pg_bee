@@ -1,2 +1,0 @@
-{"__type":"$$EventMessageAudit","id":"07bdf031-e147-4609-8f6f-398fda2a6a0d","ts":"2025-07-26T13:24:46.073+00:00","eventName":"n8n.audit.user.login.success","message":"n8n.audit.user.login.success","payload":{"userId":"65048b5d-5d82-453b-bc05-79774669a031","_email":"vaishnavraj029@gmail.com","_firstName":"Vaishnav","_lastName":"Raj","globalRole":"global:owner","authenticationMethod":"email"}}
-{"__type":"$$EventMessageConfirm","confirm":"07bdf031-e147-4609-8f6f-398fda2a6a0d","ts":"2025-07-26T13:24:46.074+00:00","source":{"id":"0","name":"eventBus"}}
